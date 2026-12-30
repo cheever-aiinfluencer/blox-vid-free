@@ -23,6 +23,17 @@ If Colab disconnects, run **1 → 4 → 7 → 8** with the same choices. It carr
 - **Use your own .json:** put it in `My Drive/BLOX_VID/stories/`, then type its name in step 4.
 - **Build one with Gemini:** answer the questions in step 3. No Gemini? The notebook has a prompt to paste into any AI chat.
 
+## Use your own AI
+Works with AI agents like Claude Code, Codex or Gemini CLI, and with AI chats that can open links. Give it this line with
+your idea at the end:
+
+```
+Read https://raw.githubusercontent.com/cheever-aiinfluencer/blox-vid-free/main/AGENTS.md and make me a BLOX_VID story about
+```
+
+It writes the story and tells you where to put it. If your AI can't open links, paste in the text of
+[AGENTS.md](AGENTS.md) instead. To write a story by hand, every option is in [STORY_OPTIONS.md](STORY_OPTIONS.md).
+
 Google limits how long free accounts can use a GPU, and the limit changes. If it says no GPU is available, try again later.
 
 ## Credits
