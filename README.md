@@ -10,6 +10,8 @@ Make blocky, Roblox-style story videos for free on a Google Colab GPU. It works 
 ## What you need
 - A Google account. The notebook saves your videos to your own Google Drive.
 - About 35 minutes for a 40-second video. Keep the page open while it runs.
+- A little patience with the free GPU: Google limits how long free accounts can use one, and the limit changes. If it says no
+  GPU is available, try again later.
 
 ## How to use it
 1. Open the notebook with the link above. Colab warns that Google didn't write it: tap **Run anyway**.
@@ -33,8 +35,6 @@ Read https://raw.githubusercontent.com/cheever-aiinfluencer/blox-vid-free/main/A
 
 It writes the story and tells you where to put it. If your AI can't open links, paste in the text of
 [AGENTS.md](AGENTS.md) instead. To write a story by hand, every option is in [STORY_OPTIONS.md](STORY_OPTIONS.md).
-
-Google limits how long free accounts can use a GPU, and the limit changes. If it says no GPU is available, try again later.
 
 ## Credits
 - Town and road models by [Kenney](https://kenney.nl) (CC0)
